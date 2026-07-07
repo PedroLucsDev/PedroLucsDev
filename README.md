@@ -4,7 +4,7 @@ Estudante de Ciência da Computação na UFCG | Técnico em Informática pelo IF
 
 Desenvolvedor Backend com experiência em projetos de pesquisa e extensão envolvendo desenvolvimento de software, análise de dados e automação.
 
-## 🚀 Tecnologias
+## Tecnologias
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,php,nodejs,js,linux,arduino&theme=dark" />
 
