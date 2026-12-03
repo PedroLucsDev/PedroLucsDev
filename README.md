@@ -8,7 +8,7 @@ Desenvolvedor Backend com experiência em projetos de pesquisa e extensão envol
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,php,nodejs,js,linux,arduino&theme=dark" />
 
-## Projetos
+## Projetos acadêmicos 
 
 Atmos
 - Estação meteorológica com Arduino e interface web para monitoramento de dados ambientais.
